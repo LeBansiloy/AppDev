@@ -5,6 +5,7 @@ import { useNavigation } from '@react-navigation/native';
 import CustomButton from '../../components/CustomButton';
 import CustomTextInput from '../../components/CustomTextInput';
 import { ROUTES } from '../../utils';
+import Image from '../../utils/image';
 
 const Login = () => {
   // GETTER //SETTER
@@ -37,8 +38,8 @@ const Login = () => {
           }}
           textStyle={{
             fontSize: 15,
-            backgroundColor: 'gray',
             borderRadius: 10,
+
           }}
         />
 
@@ -55,7 +56,6 @@ const Login = () => {
           }}
           textStyle={{
             fontSize: 15,
-            backgroundColor: 'gray',
             borderRadius: 10,
           }}
         />
